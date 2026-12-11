@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Uditi Chawla portfolio</title>
+<meta name="claude:search" content="A personal portfolio website for a senior backend and AI engineer. Visitors can switch the page between backend, AI engineering and product views, see a diagram of a grounded LLM pipeline, a career route of four stations with impact figures, case studies, experience, skills and contact details. Deep navy header with sky blue and pink accents; also called an online resume, CV site or personal homepage.">
+<meta name="description" content="Uditi Chawla, Senior Backend & AI Engineer. 5+ years shipping Python services and LLM features at Petco, Cars24, Siemens and TCS Research.">
+<meta property="og:title" content="Uditi Chawla · Senior Backend & AI Engineer">
+<meta property="og:description" content="Shipped 3 AI features for Petco, 30% faster loan approvals at Cars24, 40% higher API throughput at Siemens, 60% lower search latency at TCS.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a2540'/%3E%3Ctext x='32' y='42' font-family='Arial' font-size='26' font-weight='700' fill='%238fd3ff' text-anchor='middle'%3EUC%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a calm, confident engineer's homepage a recruiter scans in 30 seconds
+   IDEA a transit map of a career, plus the system diagram an engineer would sketch on a whiteboard
+   PICTURE hero: the grounded-LLM pipeline she shipped at Petco; below: four career stations on one line
+   COLOUR deep sea #0a2540 header, white page, sky #8fd3ff and signal pink #ff5c8a
+   TYPE Hanken Grotesk 300 very large for the name + Hanken Grotesk text
+   LAYOUT name and pitch left, pipeline right; route full width beneath; phone stacks title, pipeline, route */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#08182b);--ink:light-dark(#0c1b2e,#e8f1fb);--soft:light-dark(#4a5a6e,#a9b9cc);--line:light-dark(#dde4ec,#1d3350);--panel:light-dark(#f3f7fb,#0e2238);--sea:#0a2540;--deep:#071b31;--sky:#8fd3ff;--pink:#ff5c8a;--acc:light-dark(#0b6fb8,#8fd3ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+a{color:var(--acc)}
+h2{font-size:clamp(28px,3.4vw,38px);line-height:1.08;letter-spacing:-.02em;font-weight:600;margin:0 0 10px;text-wrap:balance}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.lede{color:var(--soft);max-width:62ch;margin:0 0 28px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.bar{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--sea) 94%,transparent);backdrop-filter:blur(8px);color:#fff;padding:10px max(5vw,16px);border-bottom:1px solid rgba(143,211,255,.14)}
+.bar .wrap{display:flex;flex-wrap:wrap;gap:6px 22px;align-items:center;justify-content:space-between}
+.bar b{font-weight:600;letter-spacing:-.01em;font-size:17px}
+.bar nav{display:flex;flex-wrap:wrap;gap:0 18px}
+.bar nav a{color:#cfe4f5;text-decoration:none;font-size:15px;padding:10px 0}
+.bar nav a:hover{color:#fff}
+@media(max-width:520px){.bar nav{display:none}}
+.top{background:var(--sea);color:#fff;padding-top:clamp(28px,4vw,52px)}
+.lens{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 clamp(26px,4vw,44px)}
+.lens span{color:#9fbad3;font-size:15px;margin-right:4px}
+.lens a{display:inline-flex;align-items:center;min-height:40px;padding:0 15px;border-radius:999px;border:1.5px solid rgba(143,211,255,.35);color:#d6e3f0;text-decoration:none;font-size:15px;font-weight:500}
+.lens a[aria-current=true]{background:var(--sky);border-color:var(--sky);color:var(--sea);font-weight:600}
+.lens a:focus-visible,.btn:focus-visible,.copy:focus-visible,.bar a:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:36px 56px;align-items:center;padding-bottom:clamp(30px,4vw,52px)}
+.hero h1{font-weight:300;font-size:clamp(46px,7vw,88px);line-height:1;letter-spacing:-.035em;margin:0 0 14px}
+.role{font-size:clamp(19px,2vw,23px);color:var(--sky);margin:0 0 16px;font-weight:500}
+.pitch{color:#d6e3f0;margin:0 0 22px;max-width:56ch}
+.status{display:flex;gap:10px;align-items:center;color:#fff;font-weight:500;margin:0 0 6px}
+.status i{width:10px;height:10px;border-radius:50%;background:var(--pink);box-shadow:0 0 0 5px rgba(255,92,138,.22);flex:none}
+.meta{color:#b8cce0;font-size:15.5px;margin:0 0 18px}
+.meta a{color:#fff;text-decoration:none;white-space:nowrap}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 18px;border-radius:999px;font:inherit;font-weight:600;font-size:15.5px;text-decoration:none;cursor:pointer;border:1.5px solid rgba(143,211,255,.55);color:#fff;background:transparent}
+.btn.main{background:var(--pink);border-color:var(--pink);color:#1b0710}
+.btn:hover{filter:brightness(1.08)}
+@media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="bar"><div class="wrap"><b>Uditi Chawla</b>
+ <nav aria-label="Sections"><a href="#work">Work</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+</div></div>
+
+<header class="band top">
+<div class="wrap">
+ <div class="lens" role="navigation" aria-label="Tailor this page"><span>View for</span>
+  <a href="#all" data-l="all">All roles</a><a href="#backend" data-l="backend">Backend</a><a href="#ai" data-l="ai">AI engineering</a><a href="#product" data-l="product">Product</a>
+ </div>
+ <div class="hero">
+  <div>
+   <h1>Uditi Chawla</h1>
+   <p class="role" id="role">Senior Backend &amp; AI Engineer · LLMs, RAG, Python, AWS</p>
+   <p class="pitch" id="pitch">I build Python services that carry real money, real traffic and real customers, and lately the LLM features on top of them. Over 5+ years I've shipped AI assistants for Petco, a loan-offer engine at Cars24 and analytics platforms at Siemens and TCS Research. I take a vague problem, scope it with product and business teams, and carry it to release.</p>
+   <p class="status"><i></i><span id="status">Open to backend, AI engineering and technical PM roles · can join immediately</span></p>
+   <p class="meta">Bangalore / Delhi NCR · remote, hybrid or relocation<br><a href="tel:+919289187086">+91 92891 87086</a> · <a href="tel:+917982076637">+91 79820 76637</a></p>
+   <div class="btns">
+    <a class="btn main" href="mailto:uditichawla963@gmail.com">uditichawla963@gmail.com</a>
+    <a class="btn" href="https://www.linkedin.com/in/uditichawla/">LinkedIn</a>
+   </div>
+  </div>
+
+<style>
+.pipe{background:var(--deep);border:1px solid rgba(143,211,255,.18);border-radius:18px;padding:22px 22px 18px;position:relative}
+.pipe h3{margin:0;font-size:17px;font-weight:600;color:#fff}
+.pipe .cap{margin:2px 0 16px;color:#9fbad3;font-size:14px}
+.flow{display:grid;gap:0;position:relative}
+.nd{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;align-items:center;position:relative;padding:7px 0}
+.nd .dot{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:#11335a;border:1.5px solid rgba(143,211,255,.45);position:relative;z-index:1}
+.nd .dot svg{width:22px;height:22px;stroke:var(--sky);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.nd b{display:block;color:#fff;font-weight:600;font-size:15.5px;line-height:1.3}
+.nd small{color:#9fbad3;font-size:13.5px}
+.nd:not(:last-child)::after{content:"";position:absolute;left:21px;top:calc(50% + 22px);height:calc(100% - 44px);width:2px;background:repeating-linear-gradient(180deg,var(--sky) 0 5px,transparent 5px 9px);animation:flowd 1.2s linear infinite}
+.nd.data .dot{background:#2a1430;border-color:rgba(255,92,138,.6)}.nd.data .dot svg{stroke:var(--pink)}
+.nd.out .dot{background:var(--sky);border-color:var(--sky)}.nd.out .dot svg{stroke:var(--sea)}
+.side-data{margin:-2px 0 0 58px;display:flex;flex-wrap:wrap;gap:6px}
+.side-data em{font-style:normal;font-size:13px;color:#ffd0dd;border:1px solid rgba(255,92,138,.45);border-radius:999px;padding:2px 10px}
+@keyframes flowd{to{background-position:0 9px}}
+</style>
+  <figure class="pipe" style="margin:0" aria-label="Diagram of a grounded LLM shopping assistant">
+   <h3>How I ship AI that tells the truth</h3>
+   <p class="cap">The Petco shopping assistant, simplified</p>
+   <div class="flow">
+    <div class="nd"><span class="dot"><svg viewBox="0 0 24 24"><path d="M4 5h16v10H9l-5 4z"/></svg></span><div><b>Customer asks a question</b><small>"Grain-free food for a senior beagle?"</small></div></div>
+    <div class="nd"><span class="dot"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"/></svg></span><div><b>Django REST API</b><small>auth, rate limits, session context</small></div></div>
+    <div class="nd data"><span class="dot"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v12c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12c0 1.7 3.1 3 7 3s7-1.3 7-3"/></svg></span><div><b>Retrieve from Petco's own data</b><small>RAG over catalog and customer history</small></div></div>
+    <div class="nd"><span class="dot"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/></svg></span><div><b>LLM with agent orchestration</b><small>OpenAI via LangChain, answers only from retrieved facts</small></div></div>
+    <div class="nd out"><span class="dot"><svg viewBox="0 0 24 24"><path d="M5 12l4 4 10-10"/></svg></span><div><b>Grounded answer</b><small>real products, real stock, no made-up items</small></div></div>
+   </div>
+  </figure>
+ </div>
+</div>
+</header>
+
+<style>
+.route{background:var(--sea);color:#fff;padding-top:clamp(20px,3vw,36px);border-top:1px solid rgba(143,211,255,.12)}
+.route h2{font-size:15px;font-weight:500;color:#9fbad3;letter-spacing:0;margin:0 0 6px}
+.line{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 22px;padding-top:44px}
+.line::before{content:"";position:absolute;left:0;right:0;top:20px;height:8px;border-radius:8px;background:linear-gradient(90deg,#3d6f9c,var(--sky) 70%,var(--pink))}
+.st{position:relative;padding-top:6px}
+.st::before{content:"";position:absolute;top:-34px;left:0;width:26px;height:26px;border-radius:50%;background:var(--sea);border:6px solid var(--sky);box-sizing:border-box}
+.st.now::before{border-color:var(--pink);width:30px;height:30px;top:-36px}
+.st .yr{color:#9fbad3;font-size:14px;font-variant-numeric:tabular-nums}
+.st h3{margin:2px 0 0;font-size:20px;font-weight:600;letter-spacing:-.01em;line-height:1.25}
+.st h3 small{font-weight:400;color:#9fbad3;font-size:14px}
+.st .pos{color:#cfe0f0;font-size:15px;margin:2px 0 12px}
+.st .big{font-size:clamp(34px,3.6vw,46px);font-weight:300;line-height:1;letter-spacing:-.03em;color:var(--sky)}
+.st.now .big{color:var(--pink)}
+.st .what{color:#d6e3f0;font-size:15px;margin:6px 0 0}
+@media(max-width:760px){
+ .line{grid-template-columns:minmax(0,1fr);gap:26px;padding-top:8px;padding-left:44px}
+ .line::before{left:13px;right:auto;top:12px;bottom:8px;width:6px;height:auto;background:linear-gradient(180deg,#3d6f9c,var(--sky) 70%,var(--pink))}
+ .st::before{top:4px;left:-44px}.st.now::before{top:2px;left:-46px}
+}
+</style>
+<section class="band route" aria-label="Career route">
+<div class="wrap">
+ <h2>Career so far</h2>
+ <div class="line">
+  <div class="st"><span class="yr">2019 – 2022</span><h3>TCS Research &amp; Innovation Labs</h3><p class="pos">IT Analyst / System Engineer</p><div class="big">60%</div><p class="what">lower search latency after moving SQL workloads to Elasticsearch; built a ChatGPT security bot</p></div>
+  <div class="st"><span class="yr">2023</span><h3>Siemens Technology</h3><p class="pos">Senior Backend Developer</p><div class="big">40%</div><p class="what">higher API throughput on a logistics and KPI analytics platform</p></div>
+  <div class="st"><span class="yr">2024</span><h3>Cars24 <small>via TestYantra</small></h3><p class="pos">Senior Software Developer, SDE 2</p><div class="big">30%</div><p class="what">faster loan approvals from a real-time risk and eligibility offer engine</p></div>
+  <div class="st now"><span class="yr">2025 – 2026</span><h3>Petco <small>via Shyftlabs</small></h3><p class="pos">Senior Backend Engineer, SDE 3</p><div class="big">3 AI features</div><p class="what">live for customers: shopping assistant, support automation, RAG product discovery</p></div>
+ </div>
+</div>
+</section>
+
+<style>
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(11em,1fr));border-block:1px solid var(--line)}
+.fg{padding:22px 18px 22px 0;border-right:1px solid var(--line)}
+.fg:last-child{border-right:0}
+.fg b{display:block;font-size:clamp(30px,3vw,40px);font-weight:300;letter-spacing:-.03em;line-height:1.05;white-space:nowrap}
+.fg span{color:var(--soft);font-size:15px}
+@media(max-width:600px){.fg{border-right:0;border-bottom:1px solid var(--line);padding:16px 0}.fg:last-child{border-bottom:0}}
+</style>
+<section class="band" aria-label="At a glance" style="padding-bottom:0">
+<div class="wrap figs">
+ <div class="fg"><b>5+ years</b><span>building production Python backends</span></div>
+ <div class="fg"><b>~50 req/s</b><span>peak load on services I built and ran</span></div>
+ <div class="fg"><b>1000s / day</b><span>loan applications and customer chats handled</span></div>
+ <div class="fg"><b>4 domains</b><span>e-commerce, lending, logistics, cybersecurity</span></div>
+</div>
+</section>
+
+<style>
+.cases{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.case{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:24px 24px 20px;display:flex;flex-direction:column}
+.case .org{color:var(--soft);font-size:14.5px;margin:0}
+.case h3{font-size:22px;line-height:1.2;letter-spacing:-.01em;margin:4px 0 12px;font-weight:600}
+.case dl{margin:0 0 16px;display:grid;gap:8px}
+.case dt{font-weight:600;font-size:14.5px;color:var(--acc)}
+.case dd{margin:0}
+.res{display:flex;gap:12px;align-items:baseline;border-top:1px solid var(--line);padding-top:14px;margin-top:auto}
+.res b{font-size:30px;font-weight:300;letter-spacing:-.03em;color:var(--pink);white-space:nowrap}
+.res span{color:var(--soft);font-size:15px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 16px;padding:0;list-style:none}
+.tags li{font-size:13.5px;padding:3px 10px;border-radius:999px;background:var(--bg);border:1px solid var(--line)}
+@media(max-width:820px){.cases{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="work">
+<div class="wrap">
+ <h2>Selected work</h2>
+ <p class="lede" id="worklede">Systems I designed, built or led, and what changed once they were live.</p>
+ <div class="cases" id="cases"></div>
+</div>
+</section>
+
+<style>
+.job{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr);gap:8px 40px;padding:26px 0;border-top:1px solid var(--line)}
+.job:last-child{border-bottom:1px solid var(--line)}
+.job h3{margin:0;font-size:19px;font-weight:600;line-height:1.3}
+.job .when{color:var(--soft);font-size:15px;margin:4px 0 0}
+.job ul{margin:0;padding-left:1.1em;display:grid;gap:7px}
+@media(max-width:700px){.job{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="experience" style="padding-top:0">
+<div class="wrap">
+ <h2>Experience</h2>
+ <p class="lede">Across services companies and in-house teams, usually as the engineer who also sat with product and business stakeholders to decide what to build.</p>
+ <div id="exp"></div>
+</div>
+</section>
+
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:40px;align-items:start}
+.sk{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr);gap:4px 20px;padding:12px 0;border-top:1px solid var(--line)}
+.sk b{font-weight:600}
+.sk span{color:var(--soft)}
+.how{background:var(--sea);color:#fff;border-radius:14px;padding:26px}
+.how h3{margin:0 0 12px;font-size:21px;font-weight:600}
+.how ul{margin:0;padding-left:1.1em;display:grid;gap:10px;color:#d6e3f0}
+.how strong{color:#fff}
+@media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.sk{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="skills" style="padding-top:0">
+<div class="wrap two">
+ <div>
+  <h2>Skills</h2>
+  <div id="sk"></div>
+ </div>
+ <aside class="how">
+  <h3>How I work</h3>
+  <ul>
+   <li><strong>Problem before code.</strong> I turn customer problems into requirements with product and business teams, compare options, and agree on scope and API design before building.</li>
+   <li><strong>Grounded AI.</strong> I know what LLMs, RAG and agents can really do in production, and what they cost to build and run. Answers come from the company's own data, not generic model output.</li>
+   <li><strong>Change without outages.</strong> I've helped move a live lending platform from a monolith to microservices while customers kept being served.</li>
+   <li><strong>Lifting others.</strong> I mentor junior developers through the full development lifecycle and work comfortably in Agile, cross-functional teams.</li>
+  </ul>
+ </aside>
+</div>
+</section>
+
+<style>
+.edu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.edu div{border-top:2px solid var(--ink);padding-top:14px}
+.edu h3{margin:0 0 8px;font-size:19px;font-weight:600}
+.edu p{margin:0 0 6px;color:var(--soft)}
+.edu p b{color:var(--ink);font-weight:600}
+@media(max-width:700px){.edu{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" style="padding-top:0">
+<div class="wrap edu">
+ <div><h3>Education</h3><p><b>B.Tech, Electrical and Electronics Engineering</b></p><p>Guru Tegh Bahadur Institute of Technology, Delhi · 2015 – 2019</p></div>
+ <div><h3>Certifications</h3><p>AWS Certified Developer – Associate (in progress)</p><p>Advanced Python Backend Development, Coursera</p><p>System Design Primer, Udemy</p></div>
+</div>
+</section>
+
+<style>
+.foot{background:var(--sea);color:#fff}
+.foot h2{font-weight:300;font-size:clamp(34px,5vw,58px)}
+.foot p{color:#d6e3f0;max-width:56ch}
+.foot a{color:var(--sky)}
+.mail{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:22px 0 8px}
+.mail code{font:600 clamp(17px,2.2vw,22px)/1.3 "Hanken Grotesk",sans-serif;color:var(--sky);overflow-wrap:anywhere}
+.copy{min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid rgba(143,211,255,.55);background:transparent;color:#fff;font:600 15px "Hanken Grotesk",sans-serif;cursor:pointer}
+.small{font-size:14px;color:#9fbad3!important;margin-top:36px}
+</style>
+<footer class="band foot" id="contact">
+<div class="wrap">
+ <h2>Let's talk.</h2>
+ <p>I'm looking for my next role in backend engineering, AI engineering or technical product management, and I can join immediately. Email or call, whichever is easier.</p>
+ <div class="mail"><code>uditichawla963@gmail.com</code><button class="copy" id="copy" type="button">Copy email</button></div>
+ <p>Phone: <a href="tel:+919289187086" style="white-space:nowrap">+91 92891 87086</a> · <a href="tel:+917982076637" style="white-space:nowrap">+91 79820 76637</a></p>
+ <p><a href="https://www.linkedin.com/in/uditichawla/">linkedin.com/in/uditichawla</a></p>
+ <p class="small">© 2026 Uditi Chawla · Bangalore / Delhi NCR</p>
+</div>
+</footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const lenses={
+ all:{role:'Senior Backend & AI Engineer · LLMs, RAG, Python, AWS',pitch:'I build Python services that carry real money, real traffic and real customers, and lately the LLM features on top of them. Over 5+ years I\'ve shipped AI assistants for Petco, a loan-offer engine at Cars24 and analytics platforms at Siemens and TCS Research. I take a vague problem, scope it with product and business teams, and carry it to release.',status:'Open to backend, AI engineering and technical PM roles · can join immediately',work:'Systems I designed, built or led, and what changed once they were live.',order:['petco','loan','micro','siemens','es','tcsbot'],skills:['LLMs & GenAI','Backend','Languages','Data & search','Cloud & infra','Architecture','NLP & ML','Testing','Product']},
+ backend:{role:'Senior Backend Engineer · Python, Django, AWS',pitch:'Backend engineer with 5+ years shipping Python services that carry real money, real traffic and real customers: loan decisioning at Cars24, e-commerce at Petco, logistics analytics at Siemens. I\'m strongest at the hard middle of backend work (service boundaries, data modelling, query performance, API design), and I\'m used to scoping a vague problem myself and carrying it to release.',status:'Open to senior and founding backend roles · can join immediately',work:'Backend systems I designed and ran in production, with the numbers that moved.',order:['loan','micro','siemens','es','petco','tcsbot'],skills:['Backend','Languages','Data & search','Architecture','Cloud & infra','Testing','LLMs & GenAI','NLP & ML','Product']},
+ ai:{role:'AI Engineer · LLM applications, RAG & agents',pitch:'AI engineer with 5+ years of production Python and hands-on experience taking LLM features from prototype to live traffic. At Petco I shipped three OpenAI-backed capabilities, grounding answers in the company\'s own catalog and customer data. Earlier I built a ChatGPT security bot and a multi-agent conversational system at TCS Research. I bring the backend depth AI products need to survive production.',status:'Open to AI and LLM engineering roles · can join immediately',work:'LLM, RAG and NLP systems I\'ve put in front of real users, plus the backend work that kept them fast.',order:['petco','tcsbot','es','loan','micro','siemens'],skills:['LLMs & GenAI','NLP & ML','Languages','Backend','Data & search','Cloud & infra','Architecture','Testing','Product']},
+ product:{role:'Technical Product Manager · AI & platform products',pitch:'Engineer moving into product, with 5+ years building customer-facing products in e-commerce (Petco), consumer lending (Cars24) and enterprise analytics (Siemens). I regularly turned customer problems into requirements, weighed options and agreed scope with product and business stakeholders before anything was built. I bring strong technical judgment to AI products: what LLMs, RAG and agents can do in production, and what they cost.',status:'Open to technical and AI product manager roles · can join immediately',work:'Products I helped scope and take to customers, and the outcomes they produced.',order:['petco','loan','siemens','micro','es','tcsbot'],skills:['Product','LLMs & GenAI','Architecture','Backend','Data & search','Cloud & infra','Languages','NLP & ML','Testing']}
+};
+const cases={
+ petco:{org:'Petco e-commerce · Shyftlabs · 2025–26',t:'LLM shopping assistant and RAG product discovery',p:'Petco wanted AI in its live store, but generic model answers could recommend products it doesn\'t sell or misstate customer data.',d:'Built RAG pipelines and agent-style orchestration with LangChain and OpenAI, wiring the product catalog and customer data into the model layer, served through Python/Django REST APIs next to product, customer and order workflows.',tags:['OpenAI','LangChain','RAG','Agents','Django','REST'],n:'3',r:'AI features live for customers: shopping assistant, support automation, product discovery'},
+ loan:{org:'Cars24 lending · TestYantra · 2024',t:'Real-time loan-offer engine',p:'Loan approvals were slow, and lending rules were hard-coded, so changing EMI, interest or tenure needed engineering work.',d:'Built a dynamic offer engine with real-time risk and eligibility checks, and turned EMI, rate of interest, tenure and automated renegotiation into configurable, API-driven decision logic on Redis, PostgreSQL and AWS.',tags:['Python','Django','Redis','PostgreSQL','AWS'],n:'30%',r:'faster loan approval turnaround'},
+ micro:{org:'Cars24 lending · TestYantra · 2024',t:'Monolith to microservices, under live traffic',p:'The core loan platform was one monolith, so a single failure could take down lending for every customer.',d:'Helped split it into Django/AWS microservices on Docker and Kubernetes, making the daily calls on service boundaries and backward compatibility while the platform kept serving customers.',tags:['Microservices','Docker','Kubernetes','AWS'],n:'Live',r:'migration done while customers kept being served; failures now stay within one service'},
+ siemens:{org:'Siemens Technology India · 2023',t:'Logistics optimization and KPI analytics',p:'Teams across departments needed real-time numbers on scheduling, inventory and logistics performance, and the dashboard APIs were slow.',d:'Worked from operational requirements to design the services and data pipelines, decided where logic should live, then refactored ORM usage and tuned the PostgreSQL-backed APIs behind the dashboards.',tags:['Django ORM','PostgreSQL','Data pipelines','REST'],n:'40%',r:'higher API throughput for dashboard users'},
+ es:{org:'TCS Research & Innovation Labs · 2019–22',t:'SQL to Elasticsearch search migration',p:'A legacy SQL-based search and recommendation backend was too slow for users and for real-time analytics.',d:'Moved the search workloads to Elasticsearch, reworking how data was indexed and queried so recommendations and analytics could run in real time.',tags:['Elasticsearch','SQL','Python'],n:'60%',r:'lower query latency'},
+ tcsbot:{org:'TCS Research & Innovation Labs · 2019–22',t:'ChatGPT security bot and multi-agent platform',p:'Security teams spent too much manual effort on threat detection and incident response, and every business team wanted its own bot.',d:'Built and deployed a ChatGPT-integrated security bot on AWS Lambda for real-time threat workflows; led a chatbot orchestration platform for business-specific bots, a multi-agent backend, and transformer-based sentiment, intent and entity models.',tags:['ChatGPT API','AWS Lambda','Multi-agent','NLP','Transformers'],n:'Less',r:'manual work in incident response'}
+};
+const skills={
+ 'LLMs & GenAI':'OpenAI APIs, LangChain, RAG, agent orchestration, multi-agent systems, prompt design, semantic search',
+ 'NLP & ML':'Transformer models, sentiment analysis, intent detection, entity recognition, Pandas, NumPy',
+ 'Languages':'Python, SQL, JavaScript, C++',
+ 'Backend':'Django, FastAPI, Flask, REST, GraphQL, Celery, async I/O',
+ 'Data & search':'PostgreSQL, MySQL, MongoDB, Redis, Elasticsearch',
+ 'Cloud & infra':'AWS (Lambda, EC2, S3, SQS, SNS), Docker, Kubernetes, CI/CD, CloudWatch, Sentry',
+ 'Architecture':'Microservices, event-driven design, caching, API design, system design',
+ 'Testing':'Pytest, unit and integration testing, TDD, Postman, Swagger',
+ 'Product':'Requirements and scoping, trade-off analysis, prioritization, stakeholder management, Agile delivery'
+};
+const jobs=[
+ {t:'Senior Backend Engineer (SDE 3)',c:'Shyftlabs · client Petco',w:'Nov 2025 – Apr 2026 · Noida',b:['Shipped OpenAI-backed features into Petco\'s live e-commerce product: a conversational shopping assistant, customer-support automation and RAG-based product discovery.','Built RAG pipelines and agent orchestration with LangChain so search, discovery and recommendation answers came from Petco\'s own catalog.','Designed the Python/Django services and REST APIs for product, customer and order workflows, with data consistency as the main constraint.','Worked with product and business stakeholders to turn customer problems into requirements and settle the approach before build.']},
+ {t:'Senior Software Developer (SDE 2)',c:'TestYantra · client Cars24',w:'Jan 2024 – Dec 2024 · Delhi NCR',b:['Built a loan-offer engine with real-time risk and eligibility checks, cutting approval turnaround by 30%.','Turned lending rules (EMI, interest rate, tenure, automated renegotiation) into configurable, API-driven features.','Helped move the loan platform from a monolith to Django/AWS microservices on Docker and Kubernetes, owning day-to-day calls on scope and backward compatibility.']},
+ {t:'Senior Backend Developer',c:'Siemens Technology India',w:'Feb 2023 – Dec 2023 · Delhi NCR',b:['Designed backend services and data pipelines for a logistics optimization and KPI analytics platform covering scheduling and inventory.','Gave stakeholders across departments real-time data on logistics performance.','Refactored ORM usage and tuned PostgreSQL-backed APIs, raising throughput by 40%.']},
+ {t:'IT Analyst / System Engineer',c:'TCS Research & Innovation Labs',w:'Jul 2019 – Nov 2022 · Noida',b:['Built a ChatGPT-integrated cybersecurity bot on AWS Lambda for real-time threat detection and incident response.','Led a chatbot orchestration platform for business-specific bots, and an accelerator for emotion-aware conversational agents.','Built NLP models for sentiment analysis and entity recognition on enterprise data.','Moved legacy SQL search workloads to Elasticsearch, cutting query latency by 60%.']}
+];
+document.getElementById('exp').innerHTML=jobs.map(j=>`<div class="job"><div><h3>${esc(j.t)}</h3><p class="when">${esc(j.c)}<br>${esc(j.w)}</p></div><ul>${j.b.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`).join('');
+
+const $=id=>document.getElementById(id);
+const render=()=>{
+ const key=(location.hash||'').slice(1);
+ const k=lenses[key]?key:'all';
+ const L=lenses[k];
+ $('role').textContent=L.role;$('pitch').textContent=L.pitch;$('status').textContent=L.status;$('worklede').textContent=L.work;
+ $('cases').innerHTML=L.order.map(id=>{const c=cases[id];return `<article class="case"><p class="org">${esc(c.org)}</p><h3>${esc(c.t)}</h3><dl><dt>The problem</dt><dd>${esc(c.p)}</dd><dt>What I did</dt><dd>${esc(c.d)}</dd></dl><ul class="tags">${c.tags.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><div class="res"><b>${esc(c.n)}</b><span>${esc(c.r)}</span></div></article>`}).join('');
+ $('sk').innerHTML=L.skills.map(n=>`<div class="sk"><b>${esc(n)}</b><span>${esc(skills[n])}</span></div>`).join('');
+ document.querySelectorAll('.lens a').forEach(a=>a.setAttribute('aria-current',a.dataset.l===k?'true':'false'));
+ document.title=k==='all'?'Uditi Chawla portfolio':'Uditi Chawla · '+L.role.split(' · ')[0];
+};
+document.querySelectorAll('.lens a').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();const y=window.scrollY;if(a.dataset.l==='all'){history.replaceState(null,'',location.pathname+location.search)}else{location.hash=a.dataset.l}render();window.scrollTo(0,y)}));
+window.addEventListener('hashchange',()=>{if(lenses[location.hash.slice(1)])render()});
+render();
+if(lenses[location.hash.slice(1)])window.scrollTo(0,0);
+
+const btn=$('copy');
+btn.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('uditichawla963@gmail.com');btn.textContent='Copied'}catch(e){btn.textContent='Select the address to copy'}setTimeout(()=>{btn.textContent='Copy email'},2200)});
+}
+</script>
+</body>
+</html>
