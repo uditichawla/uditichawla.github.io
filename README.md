@@ -1,6 +1,6 @@
 # Uditi Chawla · Portfolio
 
-Personal portfolio of **Uditi Chawla**, Senior Backend & AI Engineer with 5+ years of experience building production Python services and LLM features for e-commerce (Petco), consumer lending (Cars24), logistics analytics (Siemens) and cybersecurity research (TCS).
+Personal portfolio of **Uditi Chawla**, Senior Backend & AI Engineer with 6+ years of experience building production Python services and LLM features for e-commerce (Petco), consumer lending (Cars24), logistics analytics (Siemens) and cybersecurity research (TCS).
 
 **Live site:** https://uditichawla.github.io
 
